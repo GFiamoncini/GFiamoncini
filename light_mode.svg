@@ -49,8 +49,8 @@ text, tspan { white-space: pre; }
 <tspan x="423" y="354"><tspan class="key">GitHub</tspan>: <tspan class="dots">...........................</tspan><tspan class="value"> github.com/GFiamoncini</tspan></tspan>
 <tspan x="423" y="374"></tspan>
 <tspan x="423" y="394">— <tspan class="value">GitHub Stats</tspan><tspan class="dots"> ———————————————————————————————————————————</tspan></tspan>
-<tspan x="423" y="414"><tspan class="key">Repos</tspan>: <tspan class="dots">....</tspan><tspan class="value"> 21 {Contrib: 1}</tspan> | <tspan class="key">Stars</tspan>: <tspan class="dots">...................</tspan><tspan class="value"> 2</tspan></tspan>
-<tspan x="423" y="434"><tspan class="key">Commits</tspan>: <tspan class="dots">..............</tspan><tspan class="value"> 128</tspan> | <tspan class="key">Followers</tspan>: <tspan class="dots">...............</tspan><tspan class="value"> 7</tspan></tspan>
-<tspan x="423" y="454"><tspan class="key">Linhas de código</tspan>: <tspan class="value">388.548</tspan> ( <tspan class="add">396.219++</tspan>, <tspan class="del">7.671--</tspan> )</tspan>
+<tspan x="423" y="414"><tspan class="key">Repos</tspan>: <tspan class="dots">....</tspan><tspan class="value"> 22 {Contrib: 1}</tspan> | <tspan class="key">Stars</tspan>: <tspan class="dots">...................</tspan><tspan class="value"> 2</tspan></tspan>
+<tspan x="423" y="434"><tspan class="key">Commits</tspan>: <tspan class="dots">..............</tspan><tspan class="value"> 131</tspan> | <tspan class="key">Followers</tspan>: <tspan class="dots">...............</tspan><tspan class="value"> 7</tspan></tspan>
+<tspan x="423" y="454"><tspan class="key">Linhas de código</tspan>: <tspan class="value">391.511</tspan> ( <tspan class="add">398.013++</tspan>, <tspan class="del">6.502--</tspan> )</tspan>
 </text>
 </svg>

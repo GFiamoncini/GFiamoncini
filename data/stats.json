@@ -1,12 +1,12 @@
 {
-  "repos": 21,
+  "repos": 22,
   "contributed": 1,
   "stars": 2,
   "followers": 7,
-  "commits": 128,
-  "additions": 396219,
-  "deletions": 7671,
-  "updated": "2026-11-29T15:02:33Z",
+  "commits": 131,
+  "additions": 398013,
+  "deletions": 6502,
+  "updated": "2026-11-30T18:21:36Z",
   "per_repo": {
     "GFiamoncini/APIBench": {
       "commits": 3,
@@ -50,8 +50,8 @@
     },
     "GFiamoncini/GTerm": {
       "commits": 6,
-      "additions": 10405,
-      "deletions": 1369
+      "additions": 2205,
+      "deletions": 93
     },
     "GFiamoncini/GnomeCustom": {
       "commits": 21,
@@ -72,6 +72,11 @@
       "commits": 4,
       "additions": 4927,
       "deletions": 38
+    },
+    "GFiamoncini/LTerm": {
+      "commits": 3,
+      "additions": 9994,
+      "deletions": 107
     },
     "GFiamoncini/OpenTelemetry": {
       "commits": 9,
