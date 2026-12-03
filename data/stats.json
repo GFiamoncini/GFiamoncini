@@ -3,10 +3,10 @@
   "contributed": 1,
   "stars": 2,
   "followers": 7,
-  "commits": 131,
-  "additions": 398013,
-  "deletions": 6502,
-  "updated": "2026-12-02T01:11:06Z",
+  "commits": 133,
+  "additions": 398068,
+  "deletions": 6504,
+  "updated": "2026-12-03T06:14:15Z",
   "per_repo": {
     "GFiamoncini/APIBench": {
       "commits": 3,
@@ -49,8 +49,8 @@
       "deletions": 93
     },
     "GFiamoncini/GTerm": {
-      "commits": 6,
-      "additions": 2205,
+      "commits": 7,
+      "additions": 2208,
       "deletions": 93
     },
     "GFiamoncini/GnomeCustom": {
@@ -74,9 +74,9 @@
       "deletions": 38
     },
     "GFiamoncini/LTerm": {
-      "commits": 3,
-      "additions": 9994,
-      "deletions": 107
+      "commits": 4,
+      "additions": 10046,
+      "deletions": 109
     },
     "GFiamoncini/OpenTelemetry": {
       "commits": 9,
